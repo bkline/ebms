@@ -21,8 +21,6 @@ use Drupal\user\Entity\User;
 
 /**
  * Test the EBMS home pages.
- *
- * @group mysql
  */
 class HomeTest extends WebDriverTestBase {
 

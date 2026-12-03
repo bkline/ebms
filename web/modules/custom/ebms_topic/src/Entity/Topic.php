@@ -152,7 +152,7 @@ class Topic extends ContentEntityBase implements ContentEntityInterface {
   /**
    * {@inheritdoc}
    */
-  public function access($operation, AccountInterface $account = NULL, $return_as_object = FALSE) {
+  public function access($operation, ?AccountInterface $account = NULL, $return_as_object = FALSE) {
     if ($operation === 'view label') {
       return $return_as_object ? AccessResult::allowed() : TRUE;
     }

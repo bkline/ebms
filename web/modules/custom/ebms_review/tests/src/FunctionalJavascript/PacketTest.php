@@ -15,8 +15,6 @@ use Drupal\taxonomy\Entity\Term;
 
 /**
  * Test the creation and use of review packets.
- *
- * @group ebms
  */
 class PacketTest extends WebDriverTestBase {
 

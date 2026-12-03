@@ -14,7 +14,7 @@ class Profile extends ControllerBase {
   /**
    * Show information for an EBMS user account.
    */
-  public function display(User $user = NULL): array {
+  public function display(?User $user = NULL): array {
     $current_user = User::load($this->currentUser()->id());
     if (empty($user)) {
       $user = $current_user;

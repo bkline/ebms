@@ -264,10 +264,10 @@ class Article extends ContentEntityBase implements ContentEntityInterface {
   public function addState(
     string $text_id,
     int $topic_id,
-    int $user_id = NULL,
-    string $entered = NULL,
-    string $cycle = NULL,
-    string $comment = NULL
+    ?int $user_id = NULL,
+    ?string $entered = NULL,
+    ?string $cycle = NULL,
+    ?string $comment = NULL
   ): object {
 
     // We have decided that no state more advanced than 'Published' is

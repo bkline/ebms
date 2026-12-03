@@ -14,8 +14,6 @@ use Symfony\Component\Yaml\Yaml;
  * Note that this test triggers a deprecation message. Will be fixed (we hope)
  * by https://www.drupal.org/project/drupal/issues/3281667, which will allow
  * sites based on the drupal/core-recommended template to upgrade to Guzzle 7.
- *
- * @group mysql
  */
 class ArticleTest extends WebDriverTestBase {
 

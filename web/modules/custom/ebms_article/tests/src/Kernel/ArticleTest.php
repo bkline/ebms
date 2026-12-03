@@ -9,8 +9,6 @@ use Drupal\Tests\user\Traits\UserCreationTrait;
 
 /**
  * Test the article type.
- *
- * @group mysql
  */
 class ArticleTest extends KernelTestBase {
 

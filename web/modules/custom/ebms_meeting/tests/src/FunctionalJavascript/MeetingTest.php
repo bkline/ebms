@@ -11,8 +11,6 @@ use Drupal\taxonomy\Entity\Term;
 
 /**
  * Test calendar and meeting pages.
- *
- * @group ebms
  */
 class MeetingTest extends WebDriverTestBase {
 

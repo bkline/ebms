@@ -13,8 +13,6 @@ use Drupal\Core\Url;
 
 /**
  * Test the summary pages and entities.
- *
- * @group ebms
  */
 class SummaryTest extends WebDriverTestBase {
 

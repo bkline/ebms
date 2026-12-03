@@ -12,8 +12,6 @@ use Drupal\taxonomy\Entity\Term;
 
 /**
  * Test the full-text retrieval queue.
- *
- * @group mysql
  */
 class FullTextTest extends WebDriverTestBase {
 

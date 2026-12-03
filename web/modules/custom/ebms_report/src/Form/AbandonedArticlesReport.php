@@ -196,7 +196,6 @@ class AbandonedArticlesReport extends FormBase {
     $parms = "db=pubmed&retmax=$max&term=" . implode(',', $pmids) . '[UID]';
     $ch = Batch::getCurlHandle($parms, self::URL);
     $results = curl_exec($ch);
-    curl_close($ch);
 
     // Check for problems.
     $error = [];

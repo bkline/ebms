@@ -148,7 +148,7 @@ ddev stop
 To start the probject's containers:
 
 ```bash
-ddev stop
+ddev start
 ```
 
 To stop and restart the probject's containers (useful if things get sluggish

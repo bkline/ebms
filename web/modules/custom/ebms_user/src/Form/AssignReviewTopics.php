@@ -24,7 +24,7 @@ class AssignReviewTopics extends FormBase {
   /**
    * {@inheritdoc}
    */
-  public function buildForm(array $form, FormStateInterface $form_state, User $user = NULL): array {
+  public function buildForm(array $form, FormStateInterface $form_state, ?User $user = NULL): array {
 
     $boards = [];
     foreach ($user->boards as $board) {

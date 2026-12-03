@@ -10,8 +10,6 @@ use Drupal\Tests\user\Traits\UserCreationTrait;
 
 /**
  * Test the topic type.
- *
- * @group ebms
  */
 class TopicTest extends KernelTestBase {
 

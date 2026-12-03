@@ -9,8 +9,6 @@ use Drupal\taxonomy\Entity\Term;
 
 /**
  * Test the pages for managing EBMS topics.
- *
- * @group ebms
  */
 class TopicTest extends WebDriverTestBase {
 

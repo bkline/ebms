@@ -14,8 +14,6 @@ use Drupal\user\Entity\User;
 
 /**
  * Test the import scenarios.
- *
- * @group mysql
  */
 class ImportTest extends KernelTestBase {
 
@@ -194,7 +192,6 @@ class ImportTest extends KernelTestBase {
     $response = curl_exec($ch);
     $code = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     $this->assertEquals(200, $code);
-    curl_close($ch);
     usleep(500000);
     $root = new \SimpleXMLElement($response);
     $this->assertEquals('eSearchResult', $root->getName());
@@ -481,7 +478,6 @@ class ImportTest extends KernelTestBase {
     $response = curl_exec($ch);
     $code = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     $this->assertEquals(200, $code);
-    curl_close($ch);
     usleep(500000);
     $root = new \SimpleXMLElement($response);
     $journal_id = trim($root->PubmedArticle->MedlineCitation->MedlineJournalInfo->NlmUniqueID);
@@ -602,7 +598,6 @@ class ImportTest extends KernelTestBase {
     $code = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     $this->assertEquals(200, $code);
 
-    curl_close($ch);
     usleep(500000);
 
     $root = new \SimpleXMLElement($response);
@@ -632,7 +627,6 @@ class ImportTest extends KernelTestBase {
     $response = curl_exec($ch);
     $code = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     $this->assertEquals(200, $code);
-    curl_close($ch);
     usleep(500000);
 
     // Pick the first pair which has only one related article.

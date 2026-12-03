@@ -9,8 +9,6 @@ use Drupal\FunctionalJavascriptTests\WebDriverTestBase;
 
 /**ß
  * Test the group management page.
- *
- * @group mysql
  */
 class GroupTest extends WebDriverTestBase {
 

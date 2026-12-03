@@ -246,7 +246,6 @@ class Journal extends ContentEntityBase implements ContentEntityInterface {
     curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, FALSE);
     curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, FALSE);
     $compressed_response = curl_exec($ch);
-    curl_close($ch);
 
     // Throw failure exception if no files retrieved
     if (!$compressed_response) {

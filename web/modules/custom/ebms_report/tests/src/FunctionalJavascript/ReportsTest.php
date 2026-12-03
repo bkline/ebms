@@ -26,8 +26,6 @@ use Drupal\user\Entity\User;
  *
  * We can't test the journal refresh command, because NLM refuses
  * most connections from test clients. :-(
- *
- * @group ebms
  */
 class ReportsTest extends WebDriverTestBase {
 

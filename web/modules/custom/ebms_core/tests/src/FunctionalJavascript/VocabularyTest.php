@@ -8,8 +8,6 @@ use Drupal\FunctionalJavascriptTests\WebDriverTestBase;
 
 /**
  * Test EBMS vocabularies.
- *
- * @group mysql
  */
 class VocabularyTest extends WebDriverTestBase {
 

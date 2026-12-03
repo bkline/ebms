@@ -12,8 +12,6 @@ use Drupal\Core\Url;
 
 /**
  * Test the travel forms.
- *
- * @group ebms
  */
 class TravelTest extends WebDriverTestBase {
 

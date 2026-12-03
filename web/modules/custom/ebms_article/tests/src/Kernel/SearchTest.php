@@ -19,8 +19,6 @@ use Symfony\Component\Yaml\Yaml;
 
 /**
  * Test the article type.
- *
- * @group ebms
  */
 class SearchTest extends KernelTestBase {
 

@@ -13,8 +13,6 @@ use Drupal\taxonomy\Entity\Term;
 
 /**
  * Test the review/processing queues.
- *
- * @group ebms
  */
 class QueueTest extends WebDriverTestBase {
 

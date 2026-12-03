@@ -12,8 +12,6 @@ use Drupal\taxonomy\Entity\Term;
 
 /**
  * Test the board member search page.
- *
- * @group mysql
  */
 class SearchTest extends WebDriverTestBase {
 

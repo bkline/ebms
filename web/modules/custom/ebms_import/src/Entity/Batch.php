@@ -565,7 +565,6 @@ class Batch extends ContentEntityBase implements ContentEntityInterface {
       }
     }
 
-    curl_close($ch);
     return $response;
   }
 
@@ -835,7 +834,6 @@ class Batch extends ContentEntityBase implements ContentEntityInterface {
       return '';
     }
     $results = curl_exec($ch);
-    curl_close($ch);
     usleep(500000);
 
     // Parse the document and extract the journal ID.

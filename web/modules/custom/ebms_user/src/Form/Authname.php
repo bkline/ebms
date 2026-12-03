@@ -64,7 +64,7 @@ final class Authname extends FormBase {
   /**
    * {@inheritdoc}
    */
-  public function buildForm(array $form, FormStateInterface $form_state, User $user = NULL): array {
+  public function buildForm(array $form, FormStateInterface $form_state, ?User $user = NULL): array {
 
     return [
       '#title' => 'Convert User to NIH SSO Authentication',
