@@ -31,7 +31,6 @@ $DRUSH si -y --site-name=EBMS --account-pass=${USERPW} --db-url=${DBURL} \
        --site-mail=${EMAIL}
 $SUDO chmod -w ${SETTINGS}
 $DRUSH state:set system.maintenance_mode 1
-$DRUSH pmu contact
 $DRUSH then uswds_base
 $DRUSH then ebms
 $DRUSH en datetime_range
