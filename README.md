@@ -70,11 +70,10 @@ package manager for tools not supplied by Apple.
 3. Follow the instructions to install.
 4. Click on the Docker icon at the top right of your Mac's display
 5. Select *Settings*
-6. On the *General* tab set the sharing implementation to *gRPC FUSE*
-7. From the menu on the left select *Resources*
-8. Make sure *Memory* is at least 6GB
-9. Set *Virtual disk limit* to at least 100GB
-10. Click **Apply & Restart**
+6. Scroll down to *VM resources*
+7. Make sure *Memory limit* is at least 6GB
+8. Set *Disk usage limit* to at least 100GB
+9. Click **Apply & Restart**
 
 ### ddev
 
