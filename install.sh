@@ -27,6 +27,7 @@ $SUDO chmod 777 ${REPO_BASE}/logs
 cp -f ${SITE}/default.settings.php ${SETTINGS}
 $SUDO chmod +w ${SETTINGS}
 echo "\$settings['trusted_host_patterns'] = ['^${SITEHOST}\$'];" >> ${SETTINGS}
+echo "\$settings['enable_html5_validation'] = FALSE;" >> ${SETTINGS}
 $DRUSH si -y --site-name=EBMS --account-pass=${USERPW} --db-url=${DBURL} \
        --site-mail=${EMAIL}
 $SUDO chmod -w ${SETTINGS}
@@ -62,6 +63,7 @@ $DRUSH cset -y -q system.site page.front /home
 $DRUSH cset -y -q system.date country.default US
 $DRUSH cset -y -q system.date timezone.default America/New_York
 $DRUSH cset -y -q system.date timezone.user.configurable false
+$DRUSH scr --script-path=$DATA body_field
 $DRUSH scr --script-path=$DATA vocabularies
 $DRUSH scr --script-path=$DATA users
 $DRUSH scr --script-path=$DATA files
