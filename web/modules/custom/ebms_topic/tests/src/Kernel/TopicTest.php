@@ -22,6 +22,7 @@ class TopicTest extends KernelTestBase {
     'ebms_board',
     'ebms_topic',
     'file',
+    'filter',
     'system',
     'taxonomy',
     'text',

@@ -4,3 +4,5 @@ maintenance:
   css:
     theme:
       css/journal-maintenance.css: {}
+  dependencies:
+    - core/jquery

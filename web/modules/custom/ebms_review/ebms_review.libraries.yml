@@ -23,6 +23,8 @@ unpublished-articles:
   css:
     theme:
       css/unpublished-articles.css: {}
+  dependencies:
+    - core/jquery
 assigned-packet:
   css:
     theme:
