@@ -83,6 +83,7 @@ $DRUSH scr --script-path=$DATA assets
 $DRUSH scr --script-path=$DATA pubtypes
 $DRUSH scr --script-path=$DATA help
 $DRUSH scr --script-path=$DATA about
+$DRUSH scr --script-path=$DATA linkit
 $DRUSH state:set system.maintenance_mode 0
 $SUDO chmod -R 777 ${FILES}
 date

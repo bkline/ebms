@@ -25,7 +25,7 @@
         "drupal/core-recommended": "^11",
         "drupal/editor_advanced_link": "^2.2",
         "drupal/externalauth": "^2.0",
-        "drupal/linkit": "^7.0",
+        "drupal/linkit": "^7.1",
         "drupal/role_delegation": "^1.7",
         "drupal/samlauth": "^3.13",
         "drupal/uswds_base": "^3.10",
